@@ -51,6 +51,4 @@ With seed 42 and a learning rate of 0.1, mean squared error fell from **1.037266
 
 The notebook checks backpropagation against a numerical derivative. It nudges the input slightly in both directions and compares the resulting slope with `x.grad`. Try changing the input from 3 to a negative number and rerunning the check.
 
-### Credits
 
-Inspired by [Andrej Karpathy’s micrograd](https://github.com/karpathy/micrograd). This educational implementation was generated with ChatGPT.
